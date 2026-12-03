@@ -199,11 +199,22 @@
         "downloadUrl": "https://github.com/focale-editor/get-focale/releases/download/0.0.24/focale-0.0.24-macos-arm64.dmg"
       },
       "release": "https://get.focale-editor.app/macos-arm64/releases/0.0.24+24/release.json"
+    },
+    {
+      "version": "0.0.25",
+      "buildNumber": 25,
+      "platform": "macos",
+      "channel": "stable",
+      "mandatory": false,
+      "freshInstall": {
+        "downloadUrl": "https://github.com/focale-editor/get-focale/releases/download/0.0.25/focale-0.0.25-macos-arm64.dmg"
+      },
+      "release": "https://get.focale-editor.app/macos-arm64/releases/0.0.25+25/release.json"
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "publicKeyId": "release-b8a14cf445e078be6dd48257",
-    "value": "q0wEl+5vUPX/sEEFb1YvJJfPrbuOAfgCrF1vn/lO0RH7FLa2eQDWcJ2MpTlx8kpEojyXNE5QAtF+Eh/rp0QkBA=="
+    "value": "ucX5a7NfxxLmT7W8r2/mpBu8WCayrMNNVZ40pEQZHm4yHEiWB3f2JDjowAPUDL/UahxZbE7UAzQI8FDFVQE8Aw=="
   }
 }

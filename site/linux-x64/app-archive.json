@@ -199,11 +199,22 @@
         "downloadUrl": "https://github.com/focale-editor/get-focale/releases/download/0.0.24/focale-0.0.24-linux-x64.zip"
       },
       "release": "https://get.focale-editor.app/linux-x64/releases/0.0.24+24/release.json"
+    },
+    {
+      "version": "0.0.25",
+      "buildNumber": 25,
+      "platform": "linux",
+      "channel": "stable",
+      "mandatory": false,
+      "freshInstall": {
+        "downloadUrl": "https://github.com/focale-editor/get-focale/releases/download/0.0.25/focale-0.0.25-linux-x64.zip"
+      },
+      "release": "https://get.focale-editor.app/linux-x64/releases/0.0.25+25/release.json"
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "publicKeyId": "release-23f257505e09671b25e2a79d",
-    "value": "wnX23YJSHQ25jS3st8GnrRcmLag9BI6dKGPo2AOZsE8N6MGinbUqBMqmF7fO8973gNW9qIQCBtVDp/W1+xtSDQ=="
+    "value": "TkF+wXUTb9KyxqA7ZB06ZUgxIGxvz7yl3dLcCoAfI4bwu8cnxBR0QQqtxzQMqHivwBB0/pRJWX3h0AEGYChRAw=="
   }
 }
