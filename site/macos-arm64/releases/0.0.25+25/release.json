@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "packageId": "app.focaleeditor",
+  "appName": "Focale.app",
+  "version": "0.0.25",
+  "buildNumber": 25,
+  "platform": "macos",
+  "channel": "stable",
+  "artifact": {
+    "kind": "zip",
+    "url": "https://github.com/focale-editor/get-focale/releases/download/0.0.25/focale-0.0.25-macos-arm64.zip",
+    "sha256": "ddb2a61337208cdc56b0cec7fd78b49ba0ac25e3a4fccbaa0cac0ac7ccd3a8d0",
+    "length": 39729480
+  },
+  "install": {
+    "strategy": "wholeBundleReplace"
+  },
+  "signature": {
+    "algorithm": "ed25519",
+    "publicKeyId": "release-b8a14cf445e078be6dd48257",
+    "value": "Bm4oIJXFy/VaFIJ4X1fOM9Sbfll/IEJM3GiHmuMW7DceYz1z6J42L2tcXFLVQPQiciC+T2QgqQw10mgOuaTIDA=="
+  },
+  "minimumUpdaterVersion": "2.0.0",
+  "generatedAt": "2026-12-03T00:03:04.878687Z"
+}
