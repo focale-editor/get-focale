@@ -141,6 +141,8 @@ jobs:
           FOCALE_APPLE_TEAM_ID: ${{ secrets.FOCALE_APPLE_TEAM_ID }}
           FOCALE_APPLE_APP_PASSWORD: ${{ secrets.FOCALE_APPLE_APP_PASSWORD }}
         run: bash tool/distribution/setup_macos_signing/setup_macos_signing.sh
+      - if: runner.os == 'Windows'
+        run: choco install unzip --yes --no-progress
       - name: Build archive and installer
         env:
           GITHUB_TOKEN: ${{ github.token }}
