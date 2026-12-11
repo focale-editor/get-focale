@@ -126,7 +126,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - *checkout-source
-      - if: runner.os == 'Windows'
+      - &install-windows-unzip
+        if: runner.os == 'Windows'
         run: choco install unzip --yes --no-progress
       - *setup-flutter
       - if: runner.os == 'Linux'
@@ -218,6 +219,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - *checkout-source
+      - *install-windows-unzip
       - *setup-flutter
       - uses: actions/setup-python@v7
         with:
