@@ -210,11 +210,22 @@
         "downloadUrl": "https://github.com/focale-editor/get-focale/releases/download/0.0.25/focale-0.0.25-windows-x64-setup.exe"
       },
       "release": "https://get.focale-editor.app/windows-x64/releases/0.0.25+25/release.json"
+    },
+    {
+      "version": "0.0.26",
+      "buildNumber": 26,
+      "platform": "windows",
+      "channel": "stable",
+      "mandatory": false,
+      "freshInstall": {
+        "downloadUrl": "https://github.com/focale-editor/get-focale/releases/download/0.0.26/focale-0.0.26-windows-x64-setup.exe"
+      },
+      "release": "https://get.focale-editor.app/windows-x64/releases/0.0.26+26/release.json"
     }
   ],
   "signature": {
     "algorithm": "ed25519",
     "publicKeyId": "release-a04e2211e4229ea3caf5c2ed",
-    "value": "HS18aMHN8ZCW9LhHzaC5GOGOVYa3VfphQBG2ZzJg+PfUOAa53w/GMOm7d2PRxXFBQAeqlRAwKBOh4l6fUav0DQ=="
+    "value": "T6uu2RqoKpjiJ54eiGxYRT+9+aNYyt56ao5hjh8K2zO6zuQau+DVSXgiZLaXTYvqpYANKPVrmXQwsgun3Hv5CA=="
   }
 }
